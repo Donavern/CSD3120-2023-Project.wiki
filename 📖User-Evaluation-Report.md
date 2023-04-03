@@ -5,7 +5,7 @@ The application was given to players to test through this link: https://rainbow-
 The individual responses can be found here: https://github.com/Donavern/CSD3120-2023-Project/tree/main/Individual%20Responses
 
 #
-The responses are:
+The total responses are:
 
 ![image](https://user-images.githubusercontent.com/24448584/229456431-448b4e60-40f5-4ea8-beba-8d94926dc217.png)
 ![image](https://user-images.githubusercontent.com/24448584/229456495-24354245-7a00-46c0-8e65-e533133af240.png)
