@@ -1,6 +1,6 @@
 Team 12 Project Info
 
-1. Information on the application itself
+1. Information on the application itself🤔
    - VR application developed using typescript and babylonjs, tested with WebXR browser extension emulator
    - Chemistry lesson in a classroom themed environment that teaches users how to balance a simple equation
    - You can spawn H & O atoms, combine them to form molecules, combine the correct atoms/molecules to form H2, O2 and H2O
@@ -12,7 +12,7 @@ Team 12 Project Info
    - User can use either the keyboard & mouse or the oculus quest vr controllers. (Need to have 2 controllers, left & right)
 <br></br> 
 
-2. Mouse & Keyboard controls
+2. Mouse & Keyboard controls🖱⌨
    - Left Click (Select/Grab objects) (Hold for teleport)
    - Q/E (z-axis rotation)
    - W/S (x-axis rotation)
@@ -22,7 +22,7 @@ Team 12 Project Info
    - W/A/S/D (Movement keys)
 <br></br>
 
-3. Oculus Quest controls (Important to have 2 working controllers)
+3. Oculus Quest controls (Important to have 2 working controllers)🕹
    - Left Controller Trigger (Select/Grab Objects) (Hold for teleport)
    - Right Controller Trigger (Interact with Gizmos, left trigger needs to be held down)
    - Right Controller Thumbstick (Toggle Scale/Translation/Rotation Mode)
