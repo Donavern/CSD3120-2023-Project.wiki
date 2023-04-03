@@ -2,6 +2,8 @@ This video will showcase the features available in the application as well as wh
 
 https://user-images.githubusercontent.com/24448584/229531726-3809fb89-0c24-435d-81e8-1ef53e89f6a9.mp4
 
+Link to video file: https://github.com/Donavern/CSD3120-2023-Project/tree/main/Video%20Demonstration
+
 Full Text Version:
 
 Throughout the application we have added small features to help improve the immersive experience of the user.
