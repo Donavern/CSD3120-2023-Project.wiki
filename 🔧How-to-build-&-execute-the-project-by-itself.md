@@ -1,3 +1,4 @@
+### 🔧
 1. Have a stable version of JS and NPM installed
 
 2. get node_modules, run the command
