@@ -1,5 +1,5 @@
 We utilized the Virtual Reality Sickness Questionnaire detailed here: https://omb.report/icr/202012-0920-016/doc/107354700, using Google Forms to capture data on the submitted questionnaires.
-
+#
 The responses are:
 
 ![image](https://user-images.githubusercontent.com/24448584/229456431-448b4e60-40f5-4ea8-beba-8d94926dc217.png)
@@ -11,13 +11,13 @@ The responses are:
 ![image](https://user-images.githubusercontent.com/24448584/229456567-afe3a2a2-318e-44a1-8c25-6fc2a304c2f5.png)
 ![image](https://user-images.githubusercontent.com/24448584/229456579-5c952804-900b-4780-8ca1-f0404970caf6.png)
 ![image](https://user-images.githubusercontent.com/24448584/229456588-2820a2a5-0d39-4497-9f25-2f3c146ec68b.png)
-
+#
 The scoring is:
 
 ![image](https://user-images.githubusercontent.com/24448584/229456682-25bac74e-2699-4ee2-afe0-ac6a6de32732.png)
 ![image](https://user-images.githubusercontent.com/24448584/229456691-734f9ee4-3396-48b6-83bd-8c19a100cbd6.png)
 ![image](https://user-images.githubusercontent.com/24448584/229456804-d645275b-e936-482d-a7e7-068ec38c33dd.png)
-
+#
 This resulted in:
 
 Average score for Oculomotor-related symptoms : 23.07
