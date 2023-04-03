@@ -1,6 +1,9 @@
 We utilized the Virtual Reality Sickness Questionnaire detailed here: https://omb.report/icr/202012-0920-016/doc/107354700, using Google Forms to capture data on the submitted questionnaires.
 
 The application was given to players to test through this link: https://rainbow-bavarois-95f64e.netlify.app/
+
+The individual responses can be found here: https://github.com/Donavern/CSD3120-2023-Project/tree/main/Individual%20Responses
+
 #
 The responses are:
 
@@ -33,6 +36,3 @@ The study found that we got a slightly worse Oculomotor-related symptom score on
 The study suggests that future improvements to the application should focus on reducing the strain on the user's eyes which could be achieved by improving the performance of the application to improve the overall frame rate of the experience or to improve the visual fidelity of the assets to make it easier for the user to focus on them without causing strain to their eyes.
 
 Overall, this information provides valuable insights into the user experience of the application and can help guide future improvements to make the experience more comfortable and enjoyable for users.
-
-#
-The individual responses can be found here: https://github.com/Donavern/CSD3120-2023-Project/tree/main/Individual%20Responses
