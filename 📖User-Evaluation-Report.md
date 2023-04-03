@@ -1,6 +1,6 @@
 We utilized the Virtual Reality Sickness Questionnaire detailed here: https://omb.report/icr/202012-0920-016/doc/107354700, using Google Forms to capture data on the submitted questionnaires.
 
-The application was given to test by using this link: https://rainbow-bavarois-95f64e.netlify.app/
+The application was given to players to test through this link: https://rainbow-bavarois-95f64e.netlify.app/
 #
 The responses are:
 
